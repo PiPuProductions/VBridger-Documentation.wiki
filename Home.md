@@ -1,5 +1,6 @@
 Welcome to the VBridger Documentation Wiki!
 
+Chinese fan translation: [github.com/Mouwoo/VBridger-Documentation-zh_cn/wiki](github.com/Mouwoo/VBridger-Documentation-zh_cn/wiki)
 This page is a work in progress.
 
 Find everything you need regarding how VBridger functions here.\
